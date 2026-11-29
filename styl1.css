@@ -1,0 +1,780 @@
+footer{
+	background:#6F9685;
+	color:#FFFFFF;
+	text-align:center;
+	padding:25px;
+	font-family: Georgia, serif;
+	font-size: 15px;
+	letter-spacing: 1px;
+	border-top: 2x solid #800020;
+  
+}
+header{
+	background:#6F9685;
+	color:FFFFFF;
+	padding:20px;
+	text-align:center;
+	display:flex;
+	align-items:center;
+	justify-content:space-betwenn;
+}
+nav{
+	flex:1;
+	display:flex;
+	justify-content:center;
+}
+.vide{
+	width:80px;
+}
+nav ul{
+	list-style:none;
+	padding:0;
+}
+.logo img {
+	width:120px;
+	height:auto;
+	display:block;
+}
+nav ul li{
+ display:inline;
+ margin:15px;
+}
+
+nav ul li a{
+	color:#1a1a1a;
+	tex-decoration:none;
+	font-weight:bold;
+}
+	
+nav ul a:hover{
+	color:yellow;
+}
+main{
+	padding:20px;
+	text-align:center;
+}
+img{
+	max-width:100%;
+	height:auto;
+	border-radius;
+	
+}
+
+.Histo{
+	text-align:justify;
+	line-height:1rem;
+	
+}
+Body{
+	margin:0;
+	font-family:Arial, sans-serif;
+	background-color: #E5EEE9;
+	color: #1A1A1A;
+	width:100%;
+    
+}
+
+.formulaire{
+	width:400px;
+	margin:50px auto;
+	background:white;
+	padding:20px;
+	border-radius:10px;
+	box-shadow:0 0 10px RGBA(0,0,0,0.2);
+}
+
+h2{text-align:center;
+}
+label{
+	display:block;
+	margin-top:10px;
+	font-weight:bold;
+}
+
+Input, textarea{
+	width:100%;
+	padding:10px;
+	margin-top:5px;
+	border:1px solid #ccc;
+	border-radius:5px;
+	box-sizing:border-box;
+}
+
+button:hover{
+	background:#005663;
+}
+
+button{
+	width:100%;
+	padding:12px;
+	margin-top:15px;
+	background:#007BFF;
+	color:white;
+	border-radius:5px;
+	cursor:pointer;
+	font-size:16px;
+}
+
+/* Kontenè galri a */
+.face.biblio1 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 25px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 15px 20px;
+    overflow-x: auto;
+    box-sizing: border-box;
+    scroll-snap-type: x mandatory;
+}
+
+/* Kat chak imaj */
+.Biblio {
+    flex: 0 0 400px;
+    width: 400px;
+    text-align: center;
+    background: #FFFFFF;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.10);
+    box-sizing: border-box;
+    scroll-snap-align: start;
+}
+
+.face.bibliol {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+    width: 100%;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.Biblio {
+    width: 90%;
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+    background: #FFFFFF;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.10);
+    box-sizing: border-box;
+	border: 3px solid #800020 !important;
+}
+
+.Biblio img {
+    display: block;
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+	.Photo1 img{
+		width: 22%;
+		height: 220%;
+		object-fit: cover;
+		border-radius: 10px;
+		margin: 2px;
+	}
+	
+	.Photo2 img{
+		width: 22%;
+		height: 220%;
+		object-fit: cover;
+		border-radius: 10px;
+		margin: 2px;
+	}
+		
+	.Photo2{
+		display:flex;
+		justify-content: center;
+		gap: 15px;
+		margin: 20px auto;
+		flex-wrap: wrap;
+		
+	}
+	
+	.histoire {
+    background: #FFF9F3;
+    padding: 50px 5%;
+    color: #292323;
+}
+
+.titre-histoire {
+    text-align: center;
+    color: #800020;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin-bottom: 45px;
+}
+
+.origine {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    gap: 30px;
+    align-items: center;
+    margin-bottom: 45px;
+}
+
+.image-histoire img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 2px solid #800020;
+}
+
+.texte-origine h2,
+.bloc-evolution h2,
+.chronologie h2 {
+    color: #800020;
+    font-family: Georgia, serif;
+    margin-bottom: 15px;
+}
+
+.texte-origine p,
+.bloc-evolution p {
+    font-size: 17px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.evolution {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    gap: 30px;
+    align-items: center;
+    margin-bottom: 45px;
+}
+
+.bloc-evolution h2 {
+    background: #F6E2D9;
+    padding: 12px;
+    border-left: 5px solid #800020;
+    border-radius: 8px;
+    margin-top: 25px;
+}
+
+.chronologie {
+    border: 2px solid #800020;
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+}
+
+.ligne-temps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.etape {
+    text-align: center;
+}
+
+.icone {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: #F3DDD2;
+    border: 3px solid #800020;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 38px;
+    margin: auto;
+}
+
+.etape h3 {
+    color: #800020;
+    margin-top: 15px;
+}
+
+.etape p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.resume-histoire {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: #F8E5DE;
+    border-radius: 18px;
+    padding: 25px;
+    border-left: 6px solid #800020;
+}
+
+.resume-histoire h2 {
+    color: #800020;
+    white-space: nowrap;
+}
+
+.resume-histoire p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* ADAPTATION AUX PETITS ÉCRANS */
+
+@media screen and (max-width: 800px) {
+
+    .origine,
+    .evolution {
+        grid-template-columns: 1fr;
+    }
+
+    .ligne-temps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .resume-histoire {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+@media screen and (max-width: 500px) {
+
+    .ligne-temps {
+        grid-template-columns: 1fr;
+    }
+
+    .titre-histoire {
+        font-size: 28px;
+    }
+
+}
+	
+.services {
+	background: #F7F5ED;
+    padding: 65px %5;
+    text-align: center;
+    
+}
+
+.services h2 {
+    color: #173D32;
+    font-size: 30px;
+    margin-bottom: 15px;
+	letter-spacing: 2px;
+}
+
+.intro-services {
+	color:#173D32;
+    font-size: 34px;
+	font-family: Georgia, serif;
+	text-transform: uppercase;
+    margin-bottom: 20px;
+    line-height: 1.8;
+	letter-spacing: 2px;
+}
+
+.services .introdution{
+	max-width: 850px;
+	margin: 0 auto 45px;
+}
+
+.services .introduction p{
+	color: #555;
+	font-size: 17px;
+	line-height: 1.8;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+	gap:30px;
+    max-width: 1250px;
+    margin: auto;
+	
+}
+
+.service-card {
+    background: #173D32;
+	 border-radius: 12px;
+	 overflow: hidden;
+	 border: 2px solid #800020;
+	 box-shadow: 0 5px 18px rgba(0,0,0,0.10);
+	 transition:0.3s ease;
+    padding-bottom: 25px;
+    
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+	box-shadow:0 10px 25px rgba(0, 0, 0, 0.10);
+}
+
+.service-card img{
+	width:100%;
+	height: 230px;
+	object-fit: cover;
+	display: block;
+}
+
+.service-card h3 {
+    color: #D8C58A;
+	font-family:Georgia, serif;
+    font-size: 21px;
+    margin: 22px, 12px, 12px;
+}
+
+.service-card p {
+    color: #F7F5ED;
+    font-size: 15px;
+    line-height: 1.7;
+	padding: 0 18px;
+}
+
+
+.Image-principal {
+	width:100%;
+	max-width:450px;
+	height:auto;
+	display:block;
+   margin: 20px auto;
+
+}
+
+.contact {
+    background: #F7F5ED;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.contact h2 {
+    color: #173D32;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.contact > p {
+    color: #555555;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: 0 auto 35px;
+}
+
+.info-contact {
+    background: #FFFFFF;
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 30px;
+    border-radius: 12px;
+    border: 2px solid #800020;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.info-contact h3 {
+    color: #173D32;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+.info-contact p {
+    color: #555555;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 12px 0;
+}
+
+.info-contact strong {
+    color: #173D32;
+}
+
+.tarifs {
+    background: #E8EDE8;
+    padding: 50px 5%;
+    text-align: center;
+}
+
+.tarifs h2 {
+    color: #173D32;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.tarifs-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.tarif {
+    background: #FFFFFF;
+    padding: 25px;
+    border: 2px solid #800020;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.tarif h3 {
+    color: #173D32;
+    font-size: 20px;
+}
+
+.tarif p {
+    color: #555555;
+    line-height: 1.6;
+}
+
+.tarif h4 {
+    color: #B08D3C;
+    font-size: 23px;
+}
+
+.commentaires {
+    background: #F7F5ED;
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.commentaires h2 {
+    color: #173D32;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.commentaires > p {
+    color: #555555;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 750px;
+    margin: 0 auto 30px;
+}
+
+.commentaires form {
+    max-width: 700px;
+    margin: auto;
+    background: #FFFFFF;
+    padding: 35px;
+    border: 2px solid #800020;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.commentaires button {
+    width: 100%;
+    padding: 14px;
+    background: #173D32;
+    color: #E4C77B;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.commentaires button:hover {
+    background: #C5A451;
+    color: #173D32;
+}
+.abonnement {
+    width: 90%;
+    max-width: 850px;
+    min-height: 0;
+    height: auto;
+    margin: 30px auto;
+    padding: 35px;
+    box-sizing: border-box;
+}
+.abonnement-titre h2 {
+    color: #800020;
+    font-size: 30px;
+}
+
+.abonnement-titre p {
+    color: #555;
+    font-size: 17px;
+}
+
+.abonnement-prix {
+    background: #800020;
+    color: white;
+    width: 250px;
+    margin: 25px auto;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.abonnement-prix span {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.abonnement-prix p {
+    margin: 5px;
+}
+
+.abonnement-avantages {
+    text-align: left;
+    max-width: 600px;
+    margin: auto;
+}
+
+.abonnement-avantages h3 {
+    color: #800020;
+    text-align: center;
+}
+
+.abonnement-avantages ul {
+    line-height: 2;
+    color: #444;
+}
+
+.abonnement-avantages li::marker {
+    color: #800020;
+}
+
+@media screen and (max-width: 600px) {
+    .abonnement {
+        width: 90%;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .abonnement-prix {
+        width: 90%;
+        box-sizing: border-box;
+    }
+
+.accueil {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: #F7F0E3;
+    min-height: 520px;
+    padding: 50px 5%;
+    box-sizing: border-box;
+}
+
+.accueil-texte {
+    flex: 1;
+    max-width: 45%;
+    text-align: center;
+}
+
+.accueil-texte h1 {
+    color: #06452D;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    line-height: 1.2;
+}
+
+.accueil-texte p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #222222;
+    margin-bottom: 30px;
+}
+
+.accueil-image {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.accueil-image img {
+    width: 0%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+}
+
+/* SECTION DES AVANTAGES */
+
+.avantages {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 45px 4%;
+    background: #F7F0E3;
+}
+
+.avantage {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    border-right: 1px solid #B69A63;
+}
+
+.avantage span {
+    font-size: 38px;
+    color: #06452D;
+}
+
+.avantage h3 {
+    color: #06452D;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.avantage p {
+    color: #333333;
+    font-size: 14px;
+}
+
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 900px) {
+
+    .accueil {
+        flex-direction: column;
+    }
+
+    .accueil-texte,
+    .accueil-image {
+        width: 100%;
+    }
+
+    .accueil-image {
+        height: 350px;
+        border-radius: 0;
+        border-left: none;
+    }
+
+    .avantages {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    .accueil-texte h1 {
+        font-size: 32px;
+    }
+
+    .avantages {
+        grid-template-columns: 1fr;
+    }
+
+    .avantage {
+        border-right: none;
+        border-bottom: 1px solid #B69A63;
+    }
+}
