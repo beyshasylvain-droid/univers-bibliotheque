@@ -837,3 +837,64 @@ button{
     object-fit: contain;
 }	
 }
+.notre-equipe {
+    padding: 50px 25px;
+    text-align: center;
+    background-color: #F7F5ED;
+}
+
+.notre-equipe h2 {
+    color: #173D32;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.equipe-intro {
+    max-width: 850px;
+    margin: 0 auto 35px;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #333;
+}
+
+.equipe-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.membre {
+    background-color: white;
+    border-left: 4px solid #E4C77B;
+    border-radius: 10px;
+    padding: 25px;
+    width: 220px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.membre:hover {
+    transform: translateY(-7px);
+}
+
+.membre h3 {
+    color: #173D32;
+    font-size: 19px;
+}
+
+.membre p {
+    color: #555;
+    font-size: 15px;
+}
+
+.notre-equipe blockquote {
+    margin: 40px auto 0;
+    max-width: 750px;
+    color: #173D32;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 19px;
+    line-height: 1.6;
+}
