@@ -838,40 +838,45 @@ button{
 }	
 }
 .notre-equipe {
-    padding: 50px 25px;
-    text-align: center;
+    padding: 60px 30px;
     background-color: #F7F5ED;
+    text-align: center;
 }
 
+/* Titre */
 .notre-equipe h2 {
     color: #173D32;
     font-family: Georgia, serif;
     font-size: 32px;
-    margin-bottom: 25px;
+    margin-bottom: 30px;
 }
 
+/* Présentation de l'équipe */
 .equipe-intro {
     max-width: 850px;
-    margin: 0 auto 35px;
-    font-size: 17px;
+    margin: 0 auto 15px;
+    font-size: 16px;
     line-height: 1.8;
-    color: #333;
+    color: #444;
+    text-align: center;
 }
 
+/* Conteneur des membres */
 .equipe-container {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 25px;
+    max-width: 1100px;
+    margin: 45px auto;
 }
 
+/* Carte de chaque membre */
 .membre {
     background-color: white;
     border-left: 4px solid #E4C77B;
-    border-radius: 10px;
-    padding: 25px;
-    width: 220px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-radius: 12px;
+    padding: 30px 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     transition: transform 0.3s;
 }
 
@@ -879,22 +884,57 @@ button{
     transform: translateY(-7px);
 }
 
+/* Nom des membres */
 .membre h3 {
     color: #173D32;
     font-size: 19px;
+    margin-bottom: 12px;
 }
 
+/* Fonction des membres */
 .membre p {
     color: #555;
     font-size: 15px;
+    line-height: 1.5;
 }
 
+/* Citation */
 .notre-equipe blockquote {
     margin: 40px auto 0;
     max-width: 750px;
     color: #173D32;
     font-family: Georgia, serif;
     font-style: italic;
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+/* Adaptation aux tablettes */
+@media screen and (max-width: 900px) {
+    .equipe-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Adaptation aux téléphones */
+@media screen and (max-width: 600px) {
+    .notre-equipe {
+        padding: 40px 15px;
+    }
+
+    .equipe-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .notre-equipe h2 {
+        font-size: 26px;
+    }
+
+    .equipe-intro {
+        font-size: 15px;
+    }
+}
     font-size: 19px;
     line-height: 1.6;
 }
