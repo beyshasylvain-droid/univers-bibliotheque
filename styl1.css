@@ -417,14 +417,14 @@ button{
 /* CITATION FINALE */
 
 .citation-equipe {
-    border-left: 14px solid #D6A83D;
+    border-left: 8px solid #D6A83D;
     border-radius: 20px;
-    padding: 15px;
-    margin-top: 30px;
+    padding: 20px;
+    margin-top: 25px;
     font-style: italic;
     font-size: 1rem;
     text-align: center;
-	line-height: 0.5;
+	line-height: 1.5;
 }
 
 
@@ -437,15 +437,54 @@ button{
         grid-template-columns: 1fr;
     }
 
-    .ligne-temps {
-        grid-template-columns: repeat(2, 1fr);
+    .evolution-container {
+        width: 92%;
+        padding: 20px 12px;
+        margin: 25px auto;
+        box-sizing: border-box;
     }
 
-    .resume-histoire {
-        flex-direction: column;
-        text-align: center;
+    .evolution-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
     }
 
+    .evolution-item {
+        padding: 10px;
+    }
+
+    .evolution-item h3 {
+        font-size: 1.4rem;
+    }
+
+    .evolution-item p {
+        font-size: 1rem;
+    }
+
+    .notre-equipe {
+        width: 92%;
+        padding: 20px 12px;
+        box-sizing: border-box;
+    }
+
+    .equipe-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .membre {
+        width: 100%;
+        min-height: 120px;
+        padding: 45px 12px 20px;
+        box-sizing: border-box;
+    }
+
+    .citation-equipe {
+        font-size: 1rem;
+        line-height: 1.5;
+        padding: 18px;
+        overflow-wrap: break-word;
+    }
 }
 
 @media screen and (max-width: 500px) {
@@ -457,8 +496,9 @@ button{
     .titre-histoire {
         font-size: 28px;
     }
+	
+    }
 
-}
 	
 .services {
 	background: #F7F5ED;
